@@ -1,276 +1,241 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Eventos | Cinta Rota Films</title>
-  <link rel="stylesheet" href="styles.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet" />
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
+  <meta name="description" content="Foto y video para bodas, XV años, graduaciones y fiestas en Zacatecas. Paquetes completos desde $2,500.">
+  <meta property="og:title" content="Eventos | Cinta Rota Films">
+  <meta property="og:description" content="Foto y video para bodas, XV años, graduaciones y fiestas en Zacatecas. Paquetes completos desde $2,500.">
+  <meta name="theme-color" content="#3a0a63">
+  <link rel="icon" href="fotos/logo-icono.png">
+  <link rel="preload" href="fuentes/rokkitt-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="sitio.js" defer></script>
 </head>
 <body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
 
-  <!-- Botón de WhatsApp fijo abajo -->
-  <a href="https://wa.me/524921964376" class="boton-wsp" target="_blank" title="Contáctanos por WhatsApp">
-    Contactanos!!
-  </a>
-
-  <header>
-    <nav class="navbar">
+  <header class="barra">
+    <nav class="navbar" aria-label="Principal">
       <a href="index.html" class="logo">
-        <img src="fotos/logo.jpg" alt="Logo de Cinta Rota Films" class="logo-img" />
-        <span class="logo-text">Cinta Rota Films</span>
+        <img src="fotos/logo-icono.png" alt="" width="48" height="48">
+        <span>Cinta Rota Films</span>
       </a>
-      <ul class="nav-links">
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menú">
+        <span></span><span></span>
+      </button>
+      <ul class="nav-links" id="menu">
         <li><a href="index.html">Inicio</a></li>
         <li><a href="fotografia.html">Fotografía</a></li>
         <li><a href="video.html">Videos</a></li>
-        <li><a href="Eventos.html" class="active">Eventos</a></li>
+        <li><a href="Eventos.html" aria-current="page">Eventos</a></li>
       </ul>
     </nav>
-    <section class="hero">
-      <h1>Eventos Completos - Foto y Video</h1>
-        <p>
-    ¿Boda, XV años, graduación o fiesta?
-    Combina nuestros servicios de fotografía y video para capturar cada momento especial desde todos los ángulos. <br><br>
-    Desde Zacatecas, Zacatecas, México, creamos recuerdos que duran para toda la vida.
-    El combo perfecto para tu evento inolvidable.
-        </p>
-    </section>
   </header>
 
-  <main>
+  <main id="contenido">
+    <section class="portada">
+      <div class="portada-texto">
+        <h1>Foto y video para tu evento</h1>
+        <p>¿Boda, XV años, graduación o fiesta? Capturamos cada momento desde todos los ángulos para que el recuerdo dure toda la vida.</p>
+        <div class="acciones">
+          <a class="cta" href="#paquetes">Ver paquetes</a>
+          <a class="enlace" href="#galeria">Ver galería</a>
+        </div>
+      </div>
+      <img src="fotos/mini/portada-eventos.webp" alt="Bajista sonriendo en un concierto con fuego en el escenario" fetchpriority="high">
+    </section>
 
-<section class="paquetes">
-  <h2>Paquetes de Eventos Completos</h2>
+    <section class="paquetes" id="paquetes">
+      <div class="contenedor">
+        <h2>Paquetes de eventos</h2>
+        <p class="intro">Agrega extras y mira tu total al momento. La cotización nos llega por WhatsApp.</p>
+        <div class="paquetes-grid">
 
-  <!-- PAQUETE BÁSICO EVENTOS -->
-  <div class="paquete paquete-basico">
-    <h3>Evento Básico - <span class="precio" data-base="2500">$2,500</span></h3>
-    <button onclick="toggleDetalles(this)">Ver más</button>
-    <div class="detalles oculto">
-      <p style="color: black;">Perfecto para fiestas familiares, cumpleaños, graduaciones pequeñas</p>
-      <br>
-      <ul>
-        <li>📸 1.5 horas de cobertura</li>
-        <li>📸 15 fotos digitales editadas en alta calidad</li>
-        <li>🎥 Video highlights de 2-3 minutos Full HD</li>
-        <li>📱 Contenido para redes sociales (stories y posts)</li>
-        <li>🎬 Edición profesional</li>
-      </ul>
-      <p><strong>Extras:</strong></p>
-      <label><input type="checkbox" onchange="actualizarPrecio(this, 200)"> +10 fotos adicionales (+$200)</label>
-      <label><input type="checkbox" onchange="actualizarPrecio(this, 300)"> Album digital interactivo (+$300)</label>
-      <label><input type="checkbox" onchange="actualizarPrecio(this, 1000)"> Grabacion en 4K (+$1000)</label>
-      <label><input type="checkbox" onchange="actualizarPrecio(this, 1000)"> Dron (+$1000)</label>
-      <br>
-      <label>Fecha del evento: <input type="date" class="fecha-evento"></label>
-      <label>Tipo de evento: <input type="text" placeholder="Ej. Cumpleaños, Graduación..." class="tipo-evento"></label>
-      <p style="font-size: 14px; color: #555;">
-    Al hacer clic en el botón de <strong>Comprar por WhatsApp</strong>, aceptas nuestros 
-    <a href="terminos.pdf" target="_blank" style="color: #007BFF; text-decoration: underline;">
-        Términos y Condiciones
-    </a>.
-</p>
+          <article class="paquete paquete-basico" data-nombre="Evento Básico" data-base="2500">
+            <h3>Evento Básico</h3>
+            <p class="precio">$2,500 <small>MXN</small></p>
+            <p class="ideal">Perfecto para fiestas familiares, cumpleaños y graduaciones pequeñas.</p>
+            <ul class="incluye">
+              <li>1.5 horas de cobertura</li>
+              <li>15 fotos digitales editadas en alta calidad</li>
+              <li>Video highlights de 2 a 3 minutos en Full HD</li>
+              <li>Contenido para redes sociales (stories y posts)</li>
+              <li>Edición profesional</li>
+            </ul>
+            <ul class="lista-extras" hidden>
+              <li data-precio="200">10 fotos adicionales</li>
+              <li data-precio="300">Álbum digital interactivo</li>
+              <li data-precio="1000">Grabación en 4K</li>
+              <li data-precio="1000">Dron</li>
+            </ul>
+            <button class="paquete-boton" type="button">Personalizar y cotizar</button>
+          </article>
 
-      <button class="whatsapp-btn" onclick="enviarWhatsappEventos(this)">📲 Cotizar por WhatsApp</button>
-    </div>
-  </div>
+          <article class="paquete paquete-estandar" data-nombre="Evento Estándar" data-base="4000">
+            <h3>Evento Estándar</h3>
+            <p class="precio">$4,000 <small>MXN</small></p>
+            <p class="ideal">Ideal para bodas civiles, XV años y eventos corporativos.</p>
+            <ul class="incluye">
+              <li>3 horas de cobertura completa</li>
+              <li>30 fotos digitales editadas profesionalmente</li>
+              <li>Video highlights de 5 a 8 minutos</li>
+              <li>Video completo de la ceremonia o momento principal</li>
+              <li>Paquete completo para redes sociales</li>
+              <li>Edición cinematográfica con efectos</li>
+            </ul>
+            <ul class="lista-extras" hidden>
+              <li data-precio="200">10 fotos adicionales</li>
+              <li data-precio="300">Álbum digital interactivo</li>
+              <li data-precio="1000">Dron</li>
+              <li data-precio="1000">Grabación en 4K</li>
+              <li data-precio="2000">Película completa del evento</li>
+            </ul>
+            <button class="paquete-boton" type="button">Personalizar y cotizar</button>
+          </article>
 
-  <!-- PAQUETE ESTÁNDAR EVENTOS -->
-  <div class="paquete paquete-estandar">
-    <h3>Evento Estándar - <span class="precio" data-base="4000">$4,000</span></h3>
-    <button onclick="toggleDetalles(this)">Ver más</button>
-    <div class="detalles oculto">
-      <p style="color: black;">Ideal para bodas civiles, XV años, eventos corporativos</p>
-      <br>
-      <ul>
-        <li>📸 3 horas de cobertura completa</li>
-        <li>📸 30 fotos digitales editadas profesionalmente</li>
-        <li>🎥 Video highlights de 5-8 minutos</li>
-        <li>🎥 Video completo de ceremonia/momento principal</li>
-        <li>📱 Paquete completo para redes sociales</li>
-        <li>🎬 Edición cinematográfica con efectos</li>
-      </ul>
-      <p><strong>Extras:</strong></p>
-      <label><input type="checkbox" onchange="actualizarPrecio(this, 200)"> +10 fotos adicionales (+$200)</label>
-      <label><input type="checkbox" onchange="actualizarPrecio(this, 300)"> Album digital interactivo (+$300)</label>
-      <label><input type="checkbox" onchange="actualizarPrecio(this, 1000)"> Dron (+$1000)</label>
-      <label><input type="checkbox" onchange="actualizarPrecio(this, 1000)"> Grabación en 4K (+$1000)</label>
-      <label><input type="checkbox" onchange="actualizarPrecio(this, 1500)"> Pelicula Completa del evento (+$2000)</label>
-      <br>
-      <label>Fecha del evento: <input type="date" class="fecha-evento"></label>
-      <label>Tipo de evento: <input type="text" placeholder="Ej. Boda, XV años..." class="tipo-evento"></label>
-      <button class="whatsapp-btn" onclick="enviarWhatsappEventos(this)">📲 Cotizar por WhatsApp</button>
-    </div>
-  </div>
+          <article class="paquete paquete-premium" data-nombre="Evento Premium" data-base="7000">
+            <h3>Evento Premium</h3>
+            <p class="precio">$7,000 <small>MXN</small></p>
+            <p class="ideal">Para bodas completas, eventos grandes y celebraciones VIP.</p>
+            <ul class="incluye">
+              <li>Cobertura completa, todo el día</li>
+              <li>Más de 50 fotos digitales en máxima calidad</li>
+              <li>Película completa</li>
+              <li>Video highlights cinematográfico</li>
+              <li>Videos individuales: ceremonia, brindis y baile</li>
+              <li>Contenido premium para redes</li>
+              <li>Edición cinematográfica nivel profesional</li>
+            </ul>
+            <ul class="lista-extras" hidden>
+              <li data-precio="200">10 fotos adicionales</li>
+              <li data-precio="300">Álbum digital interactivo</li>
+              <li data-precio="2500">Grabación en 4K</li>
+            </ul>
+            <button class="paquete-boton" type="button">Personalizar y cotizar</button>
+          </article>
 
-  <!-- PAQUETE PREMIUM EVENTOS -->
-  <div class="paquete paquete-premium">
-    <h3>Evento Premium - <span class="precio" data-base="7000">$7,000</span></h3>
-    <button onclick="toggleDetalles(this)">Ver más</button>
-    <div class="detalles oculto">
-      <p style="color: black;">Para bodas completas, eventos grandes, celebraciones VIP</p>
-      <br>
-      <ul>
-        <li>📸 Paquete Completo</li>
-        <li>📸 Cobertura completa (todo el día)</li>
-        <li>📸 50+ fotos digitales en máxima calidad</li>
-        <li>🎥 Pelicula Completa</li>
-        <li>🎥 Video highlights cinematográfico</li>
-        <li>🎥 Videos individuales (ceremonia, brindis, baile)</li>
-        <li>📱 Contenido premium para redes</li>
-        <li>🎬 Edición cinematográfica nivel profesional</li>
-      </ul>
-      <p><strong>Extras:</strong></p>
-      <label><input type="checkbox" onchange="actualizarPrecio(this, 200)"> +10 fotos adicionales (+$200)</label>
-      <label><input type="checkbox" onchange="actualizarPrecio(this, 300)"> Album digital interactivo (+$300)</label>
-      <label><input type="checkbox" onchange="actualizarPrecio(this, 2500)"> Grabación en 4K (+$2500)</label>
-      <br>
-      <label>Fecha del evento: <input type="date" class="fecha-evento"></label>
-      <label>Tipo de evento: <input type="text" placeholder="Ej. Boda, Evento corporativo..." class="tipo-evento"></label>
-      <label>Número de invitados: <input type="number" placeholder="Aprox..." class="num-invitados"></label>
-      <p style="font-size: 14px; color: #555;">
-    Al hacer clic en el botón de <strong>Comprar por WhatsApp</strong>, aceptas nuestros 
-    <a href="terminos.pdf" target="_blank" style="color: #007BFF; text-decoration: underline;">
-        Términos y Condiciones
-    </a>.
-</p>
+        </div>
+        <p class="nota">Precios en pesos mexicanos; no incluyen impuestos. Apartas tu fecha con el 50% de anticipo. <a href="terminos.pdf" target="_blank">Términos y Condiciones</a></p>
+      </div>
+    </section>
 
-      <button class="whatsapp-btn" onclick="enviarWhatsappEventos(this)">📲 Cotizar por WhatsApp</button>
-    </div>
-  </div>
-</section>
+    <section class="galeria" id="galeria">
+      <div class="contenedor">
+        <h2>Galería de eventos</h2>
+        <div class="galeria-grid">
+          <a href="fotos/eventos/evento1.jpg"><img src="fotos/mini/evento1.webp" alt="Músico con máscara de luchador en concierto" loading="lazy"></a>
+          <a href="fotos/eventos/evento2.jpg"><img src="fotos/mini/evento2.webp" alt="Cantante con micrófono" loading="lazy"></a>
+          <a href="fotos/fiestas/fiesta1.jpg"><img src="fotos/mini/fiesta1.webp" alt="Baby shower" loading="lazy"></a>
+          <a href="fotos/eventos/evento3.jpg"><img src="fotos/mini/evento3.webp" alt="Guitarrista con fuego en el escenario" loading="lazy"></a>
+          <a href="fotos/fiestas/fiesta2.jpg"><img src="fotos/mini/fiesta2.webp" alt="Juegos en un baby shower" loading="lazy"></a>
+          <a href="fotos/eventos/evento4.jpg"><img src="fotos/mini/evento4.webp" alt="Bajista en concierto" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
 
-<section class="galeria">
-  <h2>Galería de Eventos</h2>
-  <div class="galeria-grid">
-    <a href="fotos/eventos/evento1.jpg" target="_blank" data-lightbox="eventos" data-title="Boda - Ceremonia">
-    <img src="fotos/eventos/evento1.jpg" alt="Boda - Ceremonia"></a>
-    
-    <a href="fotos/eventos/evento2.jpg" target="_blank" data-lightbox="eventos" data-title="XV Años - Sesión">
-    <img src="fotos/eventos/evento2.jpg" alt="XV Años - Sesión"></a>
-    
-    <a href="fotos/eventos/evento3.jpg" target="_blank" data-lightbox="eventos" data-title="Graduación - Familia">
-    <img src="fotos/eventos/evento3.jpg" alt="Graduación - Familia"></a>
-    
-    <a href="fotos/eventos/evento4.jpg" target="_blank" data-lightbox="eventos" data-title="Cumpleaños - Celebración">
-    <img src="fotos/eventos/evento4.jpg" alt="Cumpleaños - Celebración"></a>
-    
-    <a href="fotos/eventos/evento5.jpg" target="_blank" data-lightbox="eventos" data-title="Evento Corporativo">
-    <img src="fotos/eventos/evento5.jpg" alt="Evento Corporativo"></a>
-    
-    <a href="fotos/eventos/evento6.jpg" target="_blank" data-lightbox="eventos" data-title="Boda - Recepción">
-    <img src="fotos/eventos/evento6.jpg" alt="Boda - Recepción"></a>
-  </div>
-</section>
-
-<section class="portafolio">
-  <h2>🎬 Videos de Eventos Destacados</h2>
-  <div class="video-item">
-    <div class="video-wrapper">
-      <iframe width="560" height="315" src="https://www.youtube.com/embed/xYHLt-Lf_G8?si=u6YRcA3xAdklpyaL" title="Highlights de Boda" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      <p>Highlights de Boda - "Amor Eterno"</p>
-    </div>
-    <div class="video-wrapper">
-      <iframe width="560" height="315" src="https://www.youtube.com/embed/iyP_rPlmQJc?si=eQhTvU2Poq4QNGTf" title="XV Años Cinematográfico" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      <p>XV Años Cinematográfico - "Sueños de Princesa"</p>
-    </div>
-    <div class="video-wrapper">
-      <iframe width="560" height="315" src="https://www.youtube.com/embed/l1tTc7rHqIw?si=kCO6iFUjPfuWyOH0" title="Evento Corporativo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      <p>Evento Corporativo - "Logros y Celebración"</p>
-    </div>
-  </div>
-</section>
-
-<section class="info-adicional" style="background: linear-gradient(135deg, #2c3e50, #4ca1af); padding: 3rem 2rem; border-radius: 20px; margin: 2rem 0; text-align: center;">
-  <h2 style="color: #f1f1f1; margin-bottom: 1.5rem;">¿Qué incluye nuestro servicio de eventos?</h2>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; max-width: 1000px; margin: 0 auto;">
-    <div style="background: rgba(255,255,255,0.1); padding: 1.5rem; border-radius: 15px; backdrop-filter: blur(10px);">
-      <h3 style="color: #ffd700; margin-bottom: 1rem;">📸 Fotografía Profesional</h3>
-      <p style="color: #e0e0e0;">Capturamos cada momento importante con equipo de alta gama y edición profesional.</p>
-    </div>
-    <div style="background: rgba(255,255,255,0.1); padding: 1.5rem; border-radius: 15px; backdrop-filter: blur(10px);">
-      <h3 style="color: #ffd700; margin-bottom: 1rem;">🎥 Video Cinematográfico</h3>
-      <p style="color: #e0e0e0;">Creamos videos emotivos que cuentan la historia de tu evento de manera única.</p>
-    </div>
-    <div style="background: rgba(255,255,255,0.1); padding: 1.5rem; border-radius: 15px; backdrop-filter: blur(10px);">
-      <h3 style="color: #ffd700; margin-bottom: 1rem;">📱 Contenido para Redes</h3>
-      <p style="color: #e0e0e0;">Material optimizado para Instagram, Facebook y otras plataformas sociales.</p>
-    </div>
-  </div>
-</section>
-
+    <section class="portafolio" id="videos">
+      <div class="contenedor">
+        <h2>Nuestro trabajo en video</h2>
+        <div class="video-grid">
+          <figure class="video">
+            <div class="video-marco">
+              <a class="video-play" href="https://www.youtube.com/watch?v=iyP_rPlmQJc" target="_blank" rel="noopener" data-video="iyP_rPlmQJc" data-titulo="Sueños, de Dekzo" aria-label="Reproducir Sueños, de Dekzo">
+                <img src="https://i.ytimg.com/vi/iyP_rPlmQJc/maxresdefault.jpg" alt="" loading="lazy">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor"/></svg>
+              </a>
+            </div>
+            <figcaption><strong>Sueños, de Dekzo</strong> Video musical</figcaption>
+          </figure>
+          <figure class="video">
+            <div class="video-marco">
+              <a class="video-play" href="https://www.youtube.com/watch?v=IDwsNQKqw30" target="_blank" rel="noopener" data-video="IDwsNQKqw30" data-titulo="Decepcionado, de Dekzo" aria-label="Reproducir Decepcionado, de Dekzo">
+                <img src="https://i.ytimg.com/vi/IDwsNQKqw30/maxresdefault.jpg" alt="" loading="lazy">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor"/></svg>
+              </a>
+            </div>
+            <figcaption><strong>Decepcionado, de Dekzo</strong> Video musical</figcaption>
+          </figure>
+          <figure class="video">
+            <div class="video-marco">
+              <a class="video-play" href="https://www.youtube.com/watch?v=l1tTc7rHqIw" target="_blank" rel="noopener" data-video="l1tTc7rHqIw" data-titulo="Algo me falta" aria-label="Reproducir Algo me falta">
+                <img src="https://i.ytimg.com/vi/l1tTc7rHqIw/maxresdefault.jpg" alt="" loading="lazy">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor"/></svg>
+              </a>
+            </div>
+            <figcaption><strong>Algo me falta</strong> Cortometraje</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <p>Síguenos en Instagram, YouTube y Facebook: <strong>@cintarotafilms</strong></p>
-    <p>WhatsApp: <a href="https://wa.me/524921964376">492 196 4376</a></p>
-    <p>&copy; 2025 Cinta Rota Films</p>
+  <footer class="pie">
+    <div class="contenedor pie-grid">
+      <div>
+        <p class="pie-grande">Cuéntanos tu idea</p>
+        <a class="cta" href="https://wa.me/524921964376?text=Hola%2C%20quiero%20cotizar%20un%20proyecto%20con%20Cinta%20Rota%20Films." target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+      </div>
+      <ul>
+        <li><a href="fotografia.html">Fotografía</a></li>
+        <li><a href="video.html">Videos</a></li>
+        <li><a href="Eventos.html">Eventos</a></li>
+        <li><a href="terminos.pdf" target="_blank">Términos y Condiciones</a></li>
+      </ul>
+      <ul>
+        <li><a href="https://www.instagram.com/cintarotafilms" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.youtube.com/@cintarotafilms" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.facebook.com/cintarotafilms" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="tel:+524921964376">492 196 43 76</a></li>
+      </ul>
+    </div>
+    <p class="contenedor pie-legal">© Cinta Rota Films. Zacatecas, México.</p>
   </footer>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+  <a href="https://wa.me/524921964376?text=Hola%2C%20quiero%20cotizar%20un%20proyecto%20con%20Cinta%20Rota%20Films." class="boton-wsp" target="_blank" rel="noopener" aria-label="Contáctanos por WhatsApp">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.200-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.800-1 1.700-.9 2.500.2 1 .7 1.900 1.300 2.700a11 11 0 0 0 4.300 3.800c1.600.7 2.200.7 3 .6.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200l-.7-.4Z"/></svg>
+    <span>Contáctanos</span>
+  </a>
 
-<script>
-function toggleDetalles(boton) {
-  const detalles = boton.nextElementSibling;
-  detalles.classList.toggle("activo");
-  boton.innerText = detalles.classList.contains("activo") ? "Ver menos" : "Ver más";
-}
+  <dialog id="cotizador" class="cotizador" aria-labelledby="cotizador-titulo">
+    <form data-tipo="Tipo de evento">
+      <div class="cotizador-cabeza">
+        <h2 id="cotizador-titulo">Tu paquete</h2>
+        <button type="button" class="cerrar" data-cerrar aria-label="Cerrar"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+      </div>
+      <div class="cotizador-cuerpo">
+        <h3>Extras</h3>
+        <div class="extras"></div>
+        <h3>Tu proyecto</h3>
+        <div class="campos">
+          <label class="campo">Fecha
+            <input type="date" name="fecha">
+          </label>
+          <label class="campo">Tipo de evento
+            <input type="text" name="tipo" maxlength="80" placeholder="Ej. Boda, XV años">
+          </label>
+          <label class="campo">Número de invitados
+            <input type="number" name="invitados" min="1" inputmode="numeric" placeholder="Aproximado">
+          </label>
+        </div>
+      </div>
+      <div class="cotizador-pie">
+        <p class="total" aria-live="polite">Total estimado <strong class="total-precio"></strong></p>
+        <button class="cta" type="submit">Cotizar por WhatsApp</button>
+        <p class="legal">Al cotizar aceptas nuestros <a href="terminos.pdf" target="_blank">Términos y Condiciones</a>.</p>
+      </div>
+    </form>
+  </dialog>
 
-function actualizarPrecio(checkbox, extra) {
-  const contenedor = checkbox.closest(".paquete");
-  const precioEl = contenedor.querySelector(".precio");
-  const base = parseInt(precioEl.dataset.base);
-  const checkboxes = contenedor.querySelectorAll("input[type='checkbox']");
-  
-  let totalExtras = 0;
-  checkboxes.forEach(cb => {
-    if (cb.checked) {
-      const match = cb.parentElement.innerText.match(/\+\$(\d+)/);
-      if (match) totalExtras += parseInt(match[1]);
-    }
-  });
-
-  precioEl.innerText = `$${base + totalExtras}`;
-}
-
-function enviarWhatsappEventos(button) {
-  const paqueteDiv = button.closest(".paquete");
-  const titulo = paqueteDiv.querySelector("h3").innerText;
-  const precioTotal = paqueteDiv.querySelector(".precio").innerText;
-
-  const checkboxes = paqueteDiv.querySelectorAll("input[type='checkbox']:checked");
-  let extras = [];
-
-  checkboxes.forEach(cb => {
-    const label = cb.parentElement.innerText.trim();
-    extras.push(label);
-  });
-
-  // Obtener información del evento
-  const fecha = paqueteDiv.querySelector(".fecha-evento")?.value || "No especificada";
-  const tipoEvento = paqueteDiv.querySelector(".tipo-evento")?.value || "No especificado";
-  const numInvitados = paqueteDiv.querySelector(".num-invitados")?.value || "No especificado";
-
-  const mensaje = `🎉 ¡Hola! Estoy interesado en el *${titulo}* para mi evento.
-
-📅 *Fecha del evento:* ${fecha}
-🎊 *Tipo de evento:* ${tipoEvento}  
-👥 *Número de invitados:* ${numInvitados}
-
-📦 *Extras seleccionados:*
-${extras.length > 0 ? extras.join("\n") : "• Ninguno"}
-
-💰 *Precio Total:* ${precioTotal}
-
-¿Podrían darme más información y confirmar disponibilidad para esta fecha?`;
-
-  const numero = "524921964376";
-  const url = `https://wa.me/${numero}?text=${encodeURIComponent(mensaje)}`;
-
-  window.open(url, "_blank");
-}
-</script>
+  <dialog id="visor" class="visor" aria-label="Visor de fotos">
+    <button type="button" class="cerrar" data-cerrar aria-label="Cerrar"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <button type="button" class="flecha anterior" aria-label="Foto anterior"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+    <figure>
+      <img alt="">
+      <figcaption><span class="visor-texto"></span> <span class="visor-cuenta"></span></figcaption>
+    </figure>
+    <button type="button" class="flecha siguiente" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
+  </dialog>
 </body>
 </html>
