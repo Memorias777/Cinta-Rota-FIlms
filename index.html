@@ -1,109 +1,169 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cinta Rota Films</title>
-  <meta name="description" content="Productora audiovisual en Zacatecas. Cinta Rota Films ofrece fotografía y video para eventos, redes y videoclips.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cinta Rota Films | Foto y video en Zacatecas</title>
+  <meta name="description" content="Productora audiovisual en Zacatecas. Fotografía y video para eventos, cumpleaños, videoclips y redes sociales.">
+  <meta property="og:title" content="Cinta Rota Films | Foto y video en Zacatecas">
+  <meta property="og:description" content="Productora audiovisual en Zacatecas. Fotografía y video para eventos, cumpleaños, videoclips y redes sociales.">
+  <meta name="theme-color" content="#3a0a63">
+  <link rel="icon" href="fotos/logo-icono.png">
+  <link rel="preload" href="fuentes/rokkitt-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
+  <script src="sitio.js" defer></script>
 </head>
 <body>
-    <!-- Botón de WhatsApp fijo abajo -->
-  <a href="https://wa.me/524921964376" class="boton-wsp" target="_blank" title="Contáctanos por WhatsApp">
-    Contactanos!!
-  </a>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
 
-  <header>
-    <nav class="navbar">
-    <a href="index.html" class="logo">
-    <img src="fotos/logo.jpg" alt="Logo de Cinta Rota Films" class="logo-img">
-    <span class="logo-text">Cinta Rota Films</span>
-    </a>
-
-      <ul class="nav-links">
-        <li><a href="index.html">Inicio</a></li>
+  <header class="barra">
+    <nav class="navbar" aria-label="Principal">
+      <a href="index.html" class="logo">
+        <img src="fotos/logo-icono.png" alt="" width="48" height="48">
+        <span>Cinta Rota Films</span>
+      </a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menú">
+        <span></span><span></span>
+      </button>
+      <ul class="nav-links" id="menu">
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
         <li><a href="fotografia.html">Fotografía</a></li>
         <li><a href="video.html">Videos</a></li>
         <li><a href="Eventos.html">Eventos</a></li>
       </ul>
     </nav>
-    <section class="hero">
-      <h1>¿Necesitas fotos o videos para un evento, cumpleaños o redes sociales?</h1>
-      <p>¡En Cinta Rota Films lo hacemos!</p>
-      <a href="https://wa.me/524921964376" class="cta">Cotiza sin compromiso</a>
-    </section>
   </header>
 
-  <main>
-    <!-- Nueva sección Sobre Nosotros -->
-    <section class="sobre-nosotros">
-      <h2>Servicios</h2>
-      <div class="servicios-grid">
-        <a href="fotografia.html" class="servicio-card">
-          <img src="fotos/retrato/retrato 1.jpg" alt="Fotografía">
-          <h3>Fotografía</h3>
-          <p>Retratos, eventos y fiestas. Capturamos cada momento con estilo.</p>
-        </a>
-
-        <a href="video.html" class="servicio-card">
-          <img src="fotos/videos/video1.jpg" alt="Video">
-          <h3>Video</h3>
-          <p>Producción Audiovisual (videoclips, cortometrajes, documentales, publicidad, contenido digital)</p>
-        </a>
-
-        <a href="Eventos.html" class="servicio-card">
-          <img src="fotos/eventos/evento1.jpg" alt="Foto y Video">
-          <h3>Eventos</h3>
-          <p>El combo completo. Foto y video para cualquier ocasión.</p>
-        </a>
+  <main id="contenido">
+    <section class="hero">
+      <div class="hero-texto">
+        <h1>Fotos y video para eventos, cumpleaños y redes</h1>
+        <p>¿Lo necesitas? En Cinta Rota Films lo hacemos. Estamos en Zacatecas, México.</p>
+        <div class="acciones">
+          <a class="cta" href="https://wa.me/524921964376?text=Hola%2C%20quiero%20cotizar%20un%20proyecto%20con%20Cinta%20Rota%20Films." target="_blank" rel="noopener">Cotiza sin compromiso</a>
+          <a class="enlace" href="#servicios">Ver servicios</a>
+        </div>
+      </div>
+      <!-- Tiras de cinta: cada foto va dos veces para que el movimiento no se corte -->
+      <div class="hero-cintas">
+        <div class="cinta"><div class="cinta-pista">
+          <img src="fotos/mini/retrato1.webp" alt="Retrato con sombrero en el campo">
+          <img src="fotos/mini/evento3.webp" alt="Guitarrista en concierto con fuego en el escenario">
+          <img src="fotos/mini/retrato6.webp" alt="Retrato nocturno en el centro">
+          <img src="fotos/mini/video1.webp" alt="Escena en una caseta telefónica">
+          <img src="fotos/mini/retrato1.webp" alt="">
+          <img src="fotos/mini/evento3.webp" alt="">
+          <img src="fotos/mini/retrato6.webp" alt="">
+          <img src="fotos/mini/video1.webp" alt="">
+        </div></div>
+        <div class="cinta cinta-baja"><div class="cinta-pista">
+          <img src="fotos/mini/evento1.webp" alt="Músico con máscara de luchador">
+          <img src="fotos/mini/retrato4.webp" alt="Retrato frente a un carrusel">
+          <img src="fotos/mini/fiesta1.webp" alt="Baby shower">
+          <img src="fotos/mini/evento2.webp" alt="Cantante con micrófono">
+          <img src="fotos/mini/evento1.webp" alt="">
+          <img src="fotos/mini/retrato4.webp" alt="">
+          <img src="fotos/mini/fiesta1.webp" alt="">
+          <img src="fotos/mini/evento2.webp" alt="">
+        </div></div>
       </div>
     </section>
 
-
-    <section class="servicios">
-      <h2>Sobre Nosotros!</h2>
-      <div class="contenido-sobre-nosotros">
-        <div class="texto">
-          <p>📽️ <strong>Cinta Rota Films</strong> es una productora independiente Ubicada en la capital de Zacatecas, Mexico donde hacemos que tus ideas cobren vida. Ya sea una fiesta, un videoclip, un evento o un retrato especial, trabajamos con pasión y calidad para que cada proyecto tenga ese toque único.
-
-Nos encanta crear y cada cliente es parte del proceso. Si necesitas algo bien hecho, creativo y con buena vibra, estás en el lugar correcto. 📸</p>
+    <section class="servicios" id="servicios">
+      <div class="contenedor">
+        <h2>Servicios</h2>
+        <div class="servicios-grid">
+          <a href="fotografia.html" class="servicio-card">
+            <img src="fotos/mini/retrato-caballo.webp" alt="" loading="lazy">
+            <div>
+              <h3>Fotografía</h3>
+              <p>Retratos con estilo, en la locación que elijas.</p>
+              <span class="desde">Desde $800</span>
+            </div>
+          </a>
+          <a href="video.html" class="servicio-card">
+            <img src="fotos/mini/video1.webp" alt="" loading="lazy">
+            <div>
+              <h3>Video</h3>
+              <p>Videoclips, cortometrajes, publicidad y contenido digital.</p>
+              <span class="desde">Desde $2,000</span>
+            </div>
+          </a>
+          <a href="Eventos.html" class="servicio-card">
+            <img src="fotos/mini/evento1.webp" alt="" loading="lazy">
+            <div>
+              <h3>Eventos</h3>
+              <p>El combo completo: foto y video para cualquier ocasión.</p>
+              <span class="desde">Desde $2,500</span>
+            </div>
+          </a>
         </div>
-        <div class="media-slider">
-          <div class="slider-track">
-            <!-- Repite las imágenes dos veces para crear el bucle -->
-            <img src="fotos/nosotros/nosotros1.jpg" alt="equipo de fotografia">
-            <img src="fotos/nosotros/nosotros2.jpg" alt="servicios de fotografia">
-            <img src="fotos/nosotros/nosotros3.jpg" alt="">
-            <img src="fotos/nosotros/nosotros4.jpg" alt="">
-            <img src="fotos/nosotros/nosotros5.jpg" alt="">
-            <img src="fotos/nosotros/nosotros6.jpg" alt="">
-           
-            
-            <!-- Repetimos para efecto infinito -->
-            <img src="fotos/nosotros/nosotros1.jpg" alt="">
-            <img src="fotos/nosotros/nosotros2.jpg" alt="">
-            <img src="fotos/nosotros/nosotros3.jpg" alt="">
-            <img src="fotos/nosotros/nosotros4.jpg" alt="">
-            <img src="fotos/nosotros/nosotros5.jpg" alt="">
-            <img src="fotos/nosotros/nosotros6.jpg" alt="">
-            
-          </div>
-        </div>
-
       </div>
     </section>
 
+    <section class="nosotros" id="nosotros">
+      <div class="contenedor nosotros-grid">
+        <div>
+          <h2>Sobre nosotros</h2>
+          <p>Somos una productora independiente ubicada en la capital de Zacatecas, donde hacemos que tus ideas cobren vida. Ya sea una fiesta, un videoclip, un evento o un retrato especial, trabajamos con pasión y calidad para que cada proyecto tenga ese toque único.</p>
+          <p>Nos encanta crear y cada cliente es parte del proceso. Si necesitas algo bien hecho, creativo y con buena vibra, estás en el lugar correcto.</p>
+        </div>
+        <video class="detras-video" src="videos/nosotros/nosotros1.mp4" poster="fotos/mini/nosotros2.webp" muted loop playsinline preload="none" aria-label="Detrás de cámaras: grabación en una plaza"></video>
+      </div>
+      <div class="cinta cinta-horizontal"><div class="cinta-pista">
+          <img src="fotos/mini/nosotros1.webp" alt="Claqueta antes de grabar">
+          <img src="fotos/mini/nosotros2.webp" alt="Grabación en una plaza">
+          <img src="fotos/mini/nosotros3.webp" alt="Equipo grabando en exterior">
+          <img src="fotos/mini/nosotros4.webp" alt="Entrevista con micrófono boom">
+          <img src="fotos/mini/nosotros5.webp" alt="Rodaje en un patio">
+          <img src="fotos/mini/nosotros6.webp" alt="Sesión en estudio">
+          <img src="fotos/mini/nosotros1.webp" alt="">
+          <img src="fotos/mini/nosotros2.webp" alt="">
+          <img src="fotos/mini/nosotros3.webp" alt="">
+          <img src="fotos/mini/nosotros4.webp" alt="">
+          <img src="fotos/mini/nosotros5.webp" alt="">
+          <img src="fotos/mini/nosotros6.webp" alt="">
+      </div></div>
+    </section>
+
+    <section class="pasos">
+      <div class="contenedor">
+        <h2>Así trabajamos</h2>
+        <ol>
+          <li><h3>Arma tu paquete</h3><p>Elige foto, video o ambos, suma extras y mándanos la cotización por WhatsApp.</p></li>
+          <li><h3>Aparta tu fecha</h3><p>Se confirma con el 50% de anticipo, en efectivo o por transferencia.</p></li>
+          <li><h3>Grabamos y editamos</h3><p>Acordamos contigo la fecha de entrega según el proyecto.</p></li>
+          <li><h3>Recibe tu material</h3><p>Al liquidar, te lo entregamos en digital, listo para descargar.</p></li>
+        </ol>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <p>Síguenos en Instagram, YouTube y Facebook: <strong>@cintarotafilms</strong></p>
-    <p>WhatsApp: <a href="https://wa.me/524921964376">492 196 43 76</a></p>
-    <p>&copy; 2025 Cinta Rota Films</p>
+  <footer class="pie">
+    <div class="contenedor pie-grid">
+      <div>
+        <p class="pie-grande">Cuéntanos tu idea</p>
+        <a class="cta" href="https://wa.me/524921964376?text=Hola%2C%20quiero%20cotizar%20un%20proyecto%20con%20Cinta%20Rota%20Films." target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+      </div>
+      <ul>
+        <li><a href="fotografia.html">Fotografía</a></li>
+        <li><a href="video.html">Videos</a></li>
+        <li><a href="Eventos.html">Eventos</a></li>
+        <li><a href="terminos.pdf" target="_blank">Términos y Condiciones</a></li>
+      </ul>
+      <ul>
+        <li><a href="https://www.instagram.com/cintarotafilms" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.youtube.com/@cintarotafilms" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.facebook.com/cintarotafilms" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="tel:+524921964376">492 196 43 76</a></li>
+      </ul>
+    </div>
+    <p class="contenedor pie-legal">© Cinta Rota Films. Zacatecas, México.</p>
   </footer>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+
+  <a href="https://wa.me/524921964376?text=Hola%2C%20quiero%20cotizar%20un%20proyecto%20con%20Cinta%20Rota%20Films." class="boton-wsp" target="_blank" rel="noopener" aria-label="Contáctanos por WhatsApp">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.200-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.800-1 1.700-.9 2.500.2 1 .7 1.900 1.300 2.700a11 11 0 0 0 4.300 3.800c1.600.7 2.200.7 3 .6.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200l-.7-.4Z"/></svg>
+    <span>Contáctanos</span>
+  </a>
 </body>
 </html>

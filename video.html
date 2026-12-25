@@ -1,215 +1,205 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Fotografía | Cinta Rota Films</title>
-  <link rel="stylesheet" href="styles.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet" />
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Videos | Cinta Rota Films</title>
+  <meta name="description" content="Videoclips, cortometrajes, comerciales y contenido para redes en Zacatecas. Producción de video desde $2,000.">
+  <meta property="og:title" content="Videos | Cinta Rota Films">
+  <meta property="og:description" content="Videoclips, cortometrajes, comerciales y contenido para redes en Zacatecas. Producción de video desde $2,000.">
+  <meta name="theme-color" content="#3a0a63">
+  <link rel="icon" href="fotos/logo-icono.png">
+  <link rel="preload" href="fuentes/rokkitt-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="sitio.js" defer></script>
 </head>
 <body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
 
-  <!-- Botón de WhatsApp fijo abajo -->
-  <a href="https://wa.me/524921964376" class="boton-wsp" target="_blank" title="Contáctanos por WhatsApp">
-    Contactanos!!
-  </a>
-
-  <header>
-    <nav class="navbar">
+  <header class="barra">
+    <nav class="navbar" aria-label="Principal">
       <a href="index.html" class="logo">
-        <img src="fotos/logo.jpg" alt="Logo de Cinta Rota Films" class="logo-img" />
-        <span class="logo-text">Cinta Rota Films</span>
+        <img src="fotos/logo-icono.png" alt="" width="48" height="48">
+        <span>Cinta Rota Films</span>
       </a>
-      <ul class="nav-links">
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menú">
+        <span></span><span></span>
+      </button>
+      <ul class="nav-links" id="menu">
         <li><a href="index.html">Inicio</a></li>
-        <li><a href="fotografia.html" class="active">Fotografía</a></li>
-        <li><a href="video.html">Videos</a></li>
+        <li><a href="fotografia.html">Fotografía</a></li>
+        <li><a href="video.html" aria-current="page">Videos</a></li>
         <li><a href="Eventos.html">Eventos</a></li>
       </ul>
     </nav>
-    <section class="hero">
-      <h1>Produccion Audiovisual</h1>
-        <p>
-    En Cinta Rota Films llevamos tus ideas a la pantalla con calidad cinematográfica.
-    Ya sea un videoclip, cortometraje, comercial o contenido para redes, nuestro equipo transforma emociones en imágenes que conectan. <br><br>
-    Creamos desde Zacatecas, Zacatecas, México, con una visión fresca, artística y profesional.  
-    Si lo puedes imaginar, nosotros lo podemos filmar.
-  </p>
-    </section>
   </header>
-<section class="paquetes">
-  <h2>Paquetes de Produccion Audiovisual</h2>
-  <!-- PAQUETESSSS!!! -->
-<div class="paquete paquete-basico">
-  <h3>Video Básico - <span class="precio" data-base="2000">$2,000</span></h3>
-  <button onclick="toggleDetalles(this)">Ver más</button>
-  <div class="detalles oculto">
-    <p style="color: black;">perfecto para Videos Musicales, Videos para redes sociales etc...</p>
-    <br>
-    <ul>
-      <li>Video de hasta 3 minutos</li>
-      <li>Grabacion Full HD</li>
-      <li>Edicion avanzada con programas Premium</li>
-      <li>Equipo completo de Grabacion dependiendo las necesidades de produccion</li>
-    </ul>
-    <p><strong>Extras:</strong></p>
-    <label><input type="checkbox" onchange="actualizarPrecio(this, 500)"> Grabación en 4K (+$500)</label>
-    <label><input type="checkbox" onchange="actualizarPrecio(this, 1000)"> Anadir Dron especializado en video DJI (+$1000)</label>
-    <label><input type="checkbox" onchange="actualizarPrecio(this,1000)"> Produccion con Actores o Talentos (+$1000)</label>
-    <br>
-    <label>Fecha <input type="date" class="fecha-evento"></label>
-    <label>Tipo de video: <input type="text" placeholder="Ej. Testimonial, comercial simple..." class="tipo-evento"></label>
-    <p style="font-size: 14px; color: #555;">
-    Al hacer clic en el botón de <strong>Comprar por WhatsApp</strong>, aceptas nuestros 
-    <a href="terminos.pdf" target="_blank" style="color: #007BFF; text-decoration: underline;">
-        Términos y Condiciones
-    </a>.
-</p>
 
-    <button class="whatsapp-btn" onclick="enviarWhatsapp(this)">📲 Comprar por WhatsApp</button>
-  </div>
-</div>
+  <main id="contenido">
+    <section class="portada">
+      <div class="portada-texto">
+        <h1>Producción audiovisual</h1>
+        <p>Videoclips, cortometrajes, comerciales y contenido para redes. Si lo puedes imaginar, nosotros lo podemos filmar.</p>
+        <div class="acciones">
+          <a class="cta" href="#paquetes">Ver paquetes</a>
+          <a class="enlace" href="#videos">Ver videos</a>
+        </div>
+      </div>
+      <img src="fotos/mini/portada-video.webp" alt="Joven hablando en una caseta telefónica" fetchpriority="high">
+    </section>
 
-<div class="paquete paquete-estandar">
-  <h3>Producción Intermedia - <span class="precio" data-base="3500">$3,500</span></h3>
-  <button onclick="toggleDetalles(this)">Ver más</button>
-  <div class="detalles oculto">
-    <p style="color: black;">Ideal para Cortometrajes, Videos Musicales, Comerciales y más...</p>
-    <ul>
-      <li>Video de hasta 10 minutos</li>
-      <li>Grabacion en Full HD</li>
-      <li>Edicion Avanzada Con Programas Premium</li>
-      <li>Equipo completo de Grabacion dependiendo las necesidades de produccion</li>
-    </ul>
-    <p><strong>Extras:</strong></p>
-    <label><input type="checkbox" onchange="actualizarPrecio(this, 1000)"> Grabación en 4K (+$1000)</label>
-    <label><input type="checkbox" onchange="actualizarPrecio(this, 1000)"> Anadir Dron especializado en video DJI (+$1000)</label>
-    <label><input type="checkbox" onchange="actualizarPrecio(this,1000)"> Produccion con Actores o Talentos (+$1000)</label>
-    <br>
-    <label>Fecha <input type="date" class="fecha-evento"></label>
-    <label>Tipo de video: <input type="text" placeholder="Ej. Cortometraje, video musical sencillo..." class="tipo-evento"></label>
-    <p style="font-size: 14px; color: #555;">
-    Al hacer clic en el botón de <strong>Comprar por WhatsApp</strong>, aceptas nuestros 
-    <a href="terminos.pdf" target="_blank" style="color: #007BFF; text-decoration: underline;">
-        Términos y Condiciones
-    </a>.
-</p>
+    <section class="paquetes" id="paquetes">
+      <div class="contenedor">
+        <h2>Paquetes de video</h2>
+        <p class="intro">Agrega extras y mira tu total al momento. La cotización nos llega por WhatsApp.</p>
+        <div class="paquetes-grid">
 
-    <button class="whatsapp-btn" onclick="enviarWhatsapp(this)">📲 Comprar por WhatsApp</button>
-  </div>
-</div>
+          <article class="paquete paquete-basico" data-nombre="Video Básico" data-base="2000">
+            <h3>Video Básico</h3>
+            <p class="precio">$2,000 <small>MXN</small></p>
+            <p class="ideal">Perfecto para videos musicales y videos para redes sociales.</p>
+            <ul class="incluye">
+              <li>Video de hasta 3 minutos</li>
+              <li>Grabación Full HD</li>
+              <li>Edición avanzada con programas premium</li>
+              <li>Equipo de grabación según las necesidades de la producción</li>
+            </ul>
+            <ul class="lista-extras" hidden>
+              <li data-precio="500">Grabación en 4K</li>
+              <li data-precio="1000">Dron DJI especializado en video</li>
+              <li data-precio="1000">Producción con actores o talentos</li>
+            </ul>
+            <button class="paquete-boton" type="button">Personalizar y cotizar</button>
+          </article>
 
-<div class="paquete paquete-premium">
-  <h3>Producción Premium - <span class="precio" data-base="5000">$5000</span></h3>
-  <button onclick="toggleDetalles(this)">Ver más</button>
-  <div class="detalles oculto">
-    <p>Ideal para Documentales, Videos Musicales de alto Impacto, Cortometrajes Cinematograficos</p>
-    <ul>
-      <li>Video de hasta 30 minutos</li>
-      <li>Grabacion Full HD</li>
-      <li>Equipo profesional (cámaras, dron, luces, audio)</li>
-      <li>Edición cinematográfica (colorización, efectos, música personalizada)</li>
-    </ul>
-    <p><strong>Extras:</strong></p>
-    <label><input type="checkbox" onchange="actualizarPrecio(this, 2000)"> Grabación en 4K (+$2000)</label>
-    <label><input type="checkbox" onchange="actualizarPrecio(this, 1500)"> Grabación con guión / storyboard (+$1500)</label>
-    <label><input type="checkbox" onchange="actualizarPrecio(this, 2000)"> Producción con actores o talentos (+$2000)</label>
-    <br>
-    <label>Fecha <input type="date" class="fecha-evento"></label>
-    <label>Tipo de video: <input type="text" placeholder="Ej. Video musical, comercial grande..." class="tipo-evento"></label>
-    <p style="font-size: 14px; color: #555;">
-    Al hacer clic en el botón de <strong>Comprar por WhatsApp</strong>, aceptas nuestros 
-    <a href="terminos.pdf" target="_blank" style="color: #007BFF; text-decoration: underline;">
-        Términos y Condiciones
-    </a>.
-</p>
+          <article class="paquete paquete-estandar" data-nombre="Producción Intermedia" data-base="3500">
+            <h3>Producción Intermedia</h3>
+            <p class="precio">$3,500 <small>MXN</small></p>
+            <p class="ideal">Ideal para cortometrajes, videos musicales y comerciales.</p>
+            <ul class="incluye">
+              <li>Video de hasta 10 minutos</li>
+              <li>Grabación Full HD</li>
+              <li>Edición avanzada con programas premium</li>
+              <li>Equipo de grabación según las necesidades de la producción</li>
+            </ul>
+            <ul class="lista-extras" hidden>
+              <li data-precio="1000">Grabación en 4K</li>
+              <li data-precio="1000">Dron DJI especializado en video</li>
+              <li data-precio="1000">Producción con actores o talentos</li>
+            </ul>
+            <button class="paquete-boton" type="button">Personalizar y cotizar</button>
+          </article>
 
-    <button class="whatsapp-btn" onclick="enviarWhatsapp(this)">📲 Comprar por WhatsApp</button>
-  </div>
-</div>
+          <article class="paquete paquete-premium" data-nombre="Producción Premium" data-base="5000">
+            <h3>Producción Premium</h3>
+            <p class="precio">$5,000 <small>MXN</small></p>
+            <p class="ideal">Ideal para documentales, cortometrajes cinematográficos y videos musicales de alto impacto.</p>
+            <ul class="incluye">
+              <li>Video de hasta 30 minutos</li>
+              <li>Grabación Full HD</li>
+              <li>Equipo profesional: cámaras, dron, luces y audio</li>
+              <li>Edición cinematográfica: colorización, efectos y música personalizada</li>
+            </ul>
+            <ul class="lista-extras" hidden>
+              <li data-precio="2000">Grabación en 4K</li>
+              <li data-precio="1500">Guión y storyboard</li>
+              <li data-precio="2000">Producción con actores o talentos</li>
+            </ul>
+            <button class="paquete-boton" type="button">Personalizar y cotizar</button>
+          </article>
 
-<section class="portafolio">
-  <h2>🎬 Galería de Videoclips y Cortometrajes</h2>
-  <div class="video-item">
-    <div class="video-wrapper">
-      <iframe width="560" height="315" src="https://www.youtube.com/embed/xYHLt-Lf_G8?si=u6YRcA3xAdklpyaL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      <p>Video musical  "Sigues tan hermosa"</p>
+        </div>
+        <p class="nota">Precios en pesos mexicanos; no incluyen impuestos. Apartas tu fecha con el 50% de anticipo. <a href="terminos.pdf" target="_blank">Términos y Condiciones</a></p>
+      </div>
+    </section>
+
+    <section class="portafolio" id="videos">
+      <div class="contenedor">
+        <h2>Videoclips y cortometrajes</h2>
+        <div class="video-grid">
+          <figure class="video">
+            <div class="video-marco">
+              <a class="video-play" href="https://www.youtube.com/watch?v=xYHLt-Lf_G8" target="_blank" rel="noopener" data-video="xYHLt-Lf_G8" data-titulo="Sigues tan hermosa" aria-label="Reproducir Sigues tan hermosa">
+                <img src="https://i.ytimg.com/vi/xYHLt-Lf_G8/hqdefault.jpg" alt="" loading="lazy">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor"/></svg>
+              </a>
+            </div>
+            <figcaption><strong>Sigues tan hermosa</strong> Video musical</figcaption>
+          </figure>
+          <figure class="video">
+            <div class="video-marco">
+              <a class="video-play" href="https://www.youtube.com/watch?v=iyP_rPlmQJc" target="_blank" rel="noopener" data-video="iyP_rPlmQJc" data-titulo="Sueños, de Dekzo" aria-label="Reproducir Sueños, de Dekzo">
+                <img src="https://i.ytimg.com/vi/iyP_rPlmQJc/hqdefault.jpg" alt="" loading="lazy">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor"/></svg>
+              </a>
+            </div>
+            <figcaption><strong>Sueños, de Dekzo</strong> Video musical</figcaption>
+          </figure>
+          <figure class="video">
+            <div class="video-marco">
+              <a class="video-play" href="https://www.youtube.com/watch?v=IDwsNQKqw30" target="_blank" rel="noopener" data-video="IDwsNQKqw30" data-titulo="Algo me falta" aria-label="Reproducir Algo me falta">
+                <img src="https://i.ytimg.com/vi/IDwsNQKqw30/hqdefault.jpg" alt="" loading="lazy">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor"/></svg>
+              </a>
+            </div>
+            <figcaption><strong>Algo me falta</strong> Cortometraje</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-grid">
+      <div>
+        <p class="pie-grande">Cuéntanos tu idea</p>
+        <a class="cta" href="https://wa.me/524921964376?text=Hola%2C%20quiero%20cotizar%20un%20proyecto%20con%20Cinta%20Rota%20Films." target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+      </div>
+      <ul>
+        <li><a href="fotografia.html">Fotografía</a></li>
+        <li><a href="video.html">Videos</a></li>
+        <li><a href="Eventos.html">Eventos</a></li>
+        <li><a href="terminos.pdf" target="_blank">Términos y Condiciones</a></li>
+      </ul>
+      <ul>
+        <li><a href="https://www.instagram.com/cintarotafilms" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.youtube.com/@cintarotafilms" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.facebook.com/cintarotafilms" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="tel:+524921964376">492 196 43 76</a></li>
+      </ul>
     </div>
-    <div class="video-wrapper">
-      <iframe width="560" height="315" src="https://www.youtube.com/embed/iyP_rPlmQJc?si=eQhTvU2Poq4QNGTf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      <p>Video musical  "Sueños - Dekzo"</p>
-    </div>
-    <div class="video-wrapper">
-      <iframe width="560" height="315" src="https://www.youtube.com/embed/IDwsNQKqw30?si=xlsL9e1JbF_uHmAR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      <p>Corto  "Algo me falta"</p>
-    </div>
-    <!-- Añade más aquí -->
-  </div>
-</section>
-
-
-  <footer>
-    <p>© 2025 Cinta Rota Films. Síguenos en Instagram, YouTube y Facebook. <br />
-    <a href="https://wa.me/524921964376" target="_blank">WhatsApp: 492 196 43 76</a></p>
+    <p class="contenedor pie-legal">© Cinta Rota Films. Zacatecas, México.</p>
   </footer>
 
-  <script>
-function toggleDetalles(boton) {
-  const detalles = boton.nextElementSibling;
-  detalles.classList.toggle("activo");
-  boton.innerText = detalles.classList.contains("activo") ? "Ver menos" : "Ver más";
-}
+  <a href="https://wa.me/524921964376?text=Hola%2C%20quiero%20cotizar%20un%20proyecto%20con%20Cinta%20Rota%20Films." class="boton-wsp" target="_blank" rel="noopener" aria-label="Contáctanos por WhatsApp">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.200-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.800-1 1.700-.9 2.500.2 1 .7 1.900 1.300 2.700a11 11 0 0 0 4.300 3.800c1.600.7 2.200.7 3 .6.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200l-.7-.4Z"/></svg>
+    <span>Contáctanos</span>
+  </a>
 
-function actualizarPrecio(checkbox, extra) {
-  const contenedor = checkbox.closest(".paquete");
-  const precioEl = contenedor.querySelector(".precio");
-  const base = parseInt(precioEl.dataset.base);
-  const checkboxes = contenedor.querySelectorAll("input[type='checkbox']");
-  
-  let totalExtras = 0;
-  checkboxes.forEach(cb => {
-    if (cb.checked) {
-      const match = cb.parentElement.innerText.match(/\+\$(\d+)/);
-      if (match) totalExtras += parseInt(match[1]);
-    }
-  });
-
-  precioEl.innerText = `$${base + totalExtras}`;
-}
-/*boton de abrir menu*/
-function enviarWhatsapp(button) {
-  const paqueteDiv = button.closest(".paquete");
-  const titulo = paqueteDiv.querySelector("h3").innerText;
-  const precioTotal = paqueteDiv.querySelector(".precio").innerText;
-
-  const checkboxes = paqueteDiv.querySelectorAll("input[type='checkbox']:checked");
-  let extras = [];
-
-  checkboxes.forEach(cb => {
-    const label = cb.parentElement.innerText.trim();
-    extras.push(label);
-  });
-
-  // 🔥 Obtener fecha y tipo de evento
-  const fecha = paqueteDiv.querySelector(".fecha-evento")?.value || "No especificada";
-  const tipoEvento = paqueteDiv.querySelector(".tipo-evento")?.value || "No especificado";
-
-  const mensaje = `Hola, estoy interesado en el *${titulo}*.
-
-📅 Fecha del evento: ${fecha}
-🎉 Tipo de evento: ${tipoEvento}
-
-📦 Extras seleccionados:
-${extras.length > 0 ? extras.join("\n") : "Ninguno"}
-
-💰 *Precio Total:* ${precioTotal}`;
-
-  const numero = "524921964376"; // << Cambia esto si es necesario
-  const url = `https://wa.me/${numero}?text=${encodeURIComponent(mensaje)}`;
-
-  window.open(url, "_blank");
-}
-</script>
+  <dialog id="cotizador" class="cotizador" aria-labelledby="cotizador-titulo">
+    <form data-tipo="Tipo de video">
+      <div class="cotizador-cabeza">
+        <h2 id="cotizador-titulo">Tu paquete</h2>
+        <button type="button" class="cerrar" data-cerrar aria-label="Cerrar"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+      </div>
+      <div class="cotizador-cuerpo">
+        <h3>Extras</h3>
+        <div class="extras"></div>
+        <h3>Tu proyecto</h3>
+        <div class="campos">
+          <label class="campo">Fecha
+            <input type="date" name="fecha">
+          </label>
+          <label class="campo">Tipo de video
+            <input type="text" name="tipo" maxlength="80" placeholder="Ej. Video musical, comercial">
+          </label>
+        </div>
+      </div>
+      <div class="cotizador-pie">
+        <p class="total" aria-live="polite">Total estimado <strong class="total-precio"></strong></p>
+        <button class="cta" type="submit">Cotizar por WhatsApp</button>
+        <p class="legal">Al cotizar aceptas nuestros <a href="terminos.pdf" target="_blank">Términos y Condiciones</a>.</p>
+      </div>
+    </form>
+  </dialog>
 </body>
 </html>
